@@ -1,0 +1,15 @@
+### Command Line Arguments
+
+
+| Argument           | Description                                                                                                     | Default                          |
+| -----------------  | --------------------------------------------------------------------------------------------------------------- | -------------------------------- |
+| `--lineupId`       | Lineup ID; Read more in the [Wiki](https://github.com/jesmannstl/zap2xml/wiki/Finding-a-Lineup-ID)                    | `USA-lineupId-DEFAULT` (Attenna) |
+| `--timespan`       | Timespan in hours (up to 360 = 15 days, default: 6)                                                             | 6                                |
+| `--pref`           | User Preferences, comma separated list. `m` for showing music, `p` for showing pay-per-view, `h` for showing HD | (empty)                          |
+| `--country`        | Country code (default: `USA`) see [Allowed Country List](https://github.com/jesmannstl/zap2xml/wiki/Allowed-Country-List) for options                                              | USA                              |
+| `--postalCode`     | Postal code of where shows are available.                                                                       | 30309                            |
+| `--userAgent`      | Custom user agent string for HTTP requests.                                                                     | Uses random if not specified     |
+| `--timezone`       | Timezone                                                                                                        | System default                   |
+| `--outputFile`     | Output file name (default: xmltv.xml)                                                                           | xmltv.xml                        |
+| `--appendAsterisk` | Add * after Program name labeled New and/or Live                                                                |                                  |
+| `--mediaportal`    | List `<episode-num system="xmltv_ns">` tag first to display Season/Episode on Media Portal                      |                                  |
