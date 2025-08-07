@@ -26,4 +26,4 @@ You may also save the `outputFile` to another directory by including the path.
 If you download multiple lineups a timeout between lineups to prevent being rate limited.
 If you have multiple lineups you may also want to use https://github.com/jesmannstl/tvmerge to consolidate into a single file
 
-See Scheduling to create a batch file with a Scheduled Task/Cron job
+See [Scheduling](https://github.com/jesmannstl/zap2xml/wiki/Scheduling) to create a batch file with a Scheduled Task/Cron job
