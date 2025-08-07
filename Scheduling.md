@@ -74,7 +74,7 @@ Add the following line to run the script daily at 3:00 AM (or choose your time):
 ```
 Save and exit.
 
-#macOS
+# macOS
 
 Schedule a daily task using launchd
 Create a property list file at `~/Library/LaunchAgents/com.zap2xml.daily.plist` with the following content (update the path as needed):
