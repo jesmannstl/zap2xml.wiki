@@ -51,5 +51,5 @@ npm install
 npm run build
 ```
 
-# See How to run and scheduling for additional details
+# See [How to Run](https://github.com/jesmannstl/zap2xml/wiki/How-to-Run) and [Scheduling](https://github.com/jesmannstl/zap2xml/wiki/Scheduling) for additional details
 
