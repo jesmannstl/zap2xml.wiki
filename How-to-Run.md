@@ -8,7 +8,7 @@ Open your Command Prompt/Terminal and change to the zap2xml directory then run w
 ```
 cd /d path\to\zap2xml
 node dist/index.js --country=USA --lineupId=YOUR_LINEUP_ID --timespan=15 --country=USA --postalCode=12345
-,,,
+```
 
 This would return an EPG file xmltv.xml in your zap2xml directory (default) from your lineup specified in the US Zip Code 12345
 
