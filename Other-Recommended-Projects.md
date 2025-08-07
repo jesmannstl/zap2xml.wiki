@@ -1,7 +1,6 @@
 # Projects I use and recommend
 
 ## [Dispatcharr](https://github.com/Dispatcharr/Dispatcharr) — Your Ultimate IPTV & Stream Management Companion
-# What is Dispatcharr?
 Dispatcharr is an open-source powerhouse for managing IPTV streams and EPG data with elegance and control.
 
 ## [m3u_template](https://github.com/jesmannstl/m3u_template)
