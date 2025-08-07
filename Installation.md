@@ -4,7 +4,7 @@ Welcome to my fork.  I've been maintaining and adding upgrades to this project.
 
 ## **Install Node.js**
 
-Here’s a quick guide for installing Node.js on Windows, Linux, Raspberry Pi and macOS
+Here’s a quick guide for installing Node.js on [Windows](https://github.com/jesmannstl/zap2xml/wiki/Installation#windows), [Linux, Raspberry Pi](https://github.com/jesmannstl/zap2xml/wiki/Installation#linux-or-raspberry-pi), and [macOS](https://github.com/jesmannstl/zap2xml/wiki/Installation#macos)
 
 # **Windows**
 
