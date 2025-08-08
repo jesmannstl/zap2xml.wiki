@@ -3,7 +3,7 @@
 | Variable          | Description                                                                                                     | Default                          |
 | ----------------- | --------------------------------------------------------------------------------------------------------------- | -------------------------------- |
 | `LINEUP_ID`       | Lineup ID; Read more in the [Wiki](https://github.com/jef/zap2xml/wiki/Retrieving-Lineup-ID)                    | `USA-lineupId-DEFAULT` (Attenna) |
-| `TIMESPAN`        | Timespan in hours (up to 360 = 15 days, default: 6)                                                             | 6                                |
+| `TIMESPAN`        | Timespan in hours (up to 360 = 15 days, default: 72)                                                            | 72                                |
 | `PREF`            | User Preferences, comma separated list. `m` for showing music, `p` for showing pay-per-view, `h` for showing HD | (empty)                          |
 | `COUNTRY`         | Country code (default: `USA`)                                                                                   | USA                              |
 | `POSTAL_CODE`     | Postal code of where shows are available. Only required for Over the Air as long as COUNTRY and LINEUP_ID valid | -                            |
