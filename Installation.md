@@ -19,7 +19,7 @@ Here’s a quick guide for installing Node.js on [Windows](https://github.com/je
 ```
 sudo apt update && apt upgrade
 ```
-Install Node.js LTS version
+* Install Node.js LTS version
 ```
 sudo apt install nodejs npm
 ```
