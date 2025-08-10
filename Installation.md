@@ -11,6 +11,7 @@ Here’s a quick guide for installing Node.js on [Windows](https://github.com/je
 * Go to the official Node.js website: https://nodejs.org/
 * Download the LTS (Recommended) Windows Installer.
 * Run the installer and follow the prompts (accept defaults).
+* [Install zap2xml dependencies and build.](https://github.com/jesmannstl/zap2xml/wiki/Installation#install-zap2xml-dependencies-and-build)
 
 # Linux or Raspberry Pi
 
@@ -22,6 +23,8 @@ Install Node.js LTS version
 ```
 sudo apt install nodejs npm
 ```
+* [Install zap2xml dependencies and build.](https://github.com/jesmannstl/zap2xml/wiki/Installation#install-zap2xml-dependencies-and-build)
+
 # macOS
 
 * Open Terminal.
@@ -33,6 +36,7 @@ Install Node.js (LTS version) using Homebrew:
 ```
 brew install node
 ```
+* [Install zap2xml dependencies and build.](https://github.com/jesmannstl/zap2xml/wiki/Installation#install-zap2xml-dependencies-and-build)
 
 ## **Install zap2xml dependencies and build**
 
