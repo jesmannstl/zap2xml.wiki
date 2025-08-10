@@ -15,7 +15,7 @@ Here’s a quick guide for installing Node.js on [Windows](https://github.com/je
 
 # Linux or Raspberry Pi
 
-Open Terminal and make sure your packages are up to date
+* Open Terminal and make sure your packages are up to date
 ```
 sudo apt update && apt upgrade
 ```
@@ -28,11 +28,11 @@ sudo apt install nodejs npm
 # macOS
 
 * Open Terminal.
-** Install Homebrew if you don’t have it:
+* Install Homebrew if you don’t have it:
 ```
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-Install Node.js (LTS version) using Homebrew:
+* Install Node.js (LTS version) using Homebrew:
 ```
 brew install node
 ```
