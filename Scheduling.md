@@ -19,7 +19,7 @@ timeout /t 30 /nobreak
 node dist/index.js --country=CAN --lineupId=CAN-0005995-X --timespan=120 --postalCode=E3B3W4 --appendAsterisk --outputFile=shawcan.xml
 timeout /t 30 /nobreak
 node dist/index.js --country=MEX --lineupId=MEX-OTA09400 --timespan=360 --postalCode=09400 --mediaportal --outputFile=mex09400ota.xml
-node path/to/tvmerge/tv_merge.js --fast --preserve-order -i ditvnyc.xml shawcan.xml mex09400ota.xml -o combinedepg.xml
+node path/to/tvmerge/tv_merge.js -i ditvnyc.xml shawcan.xml mex09400ota.xml -o combinedepg.xml
 ```
 
 # Linux, Raspberry Pi, macOS
@@ -42,7 +42,7 @@ sleep 30s
 node dist/index.js --country=CAN --lineupId=CAN-0005995-X --timespan=120 --postalCode=E3B3W4 --appendAsterisk --outputFile=shawcan.xml
 sleep 30s
 node dist/index.js --country=MEX --lineupId=MEX-OTA09400 --timespan=360 --postalCode=09400 --mediaportal --outputFile=mex09400ota.xml
-node path/to/tvmerge/tv_merge.js --fast --preserve-order -i ditvnyc.xml shawcan.xml mex09400ota.xml -o combinedepg.xml
+node path/to/tvmerge/tv_merge.js -i ditvnyc.xml shawcan.xml mex09400ota.xml -o combinedepg.xml
 ```
 Then Make the script executable:
 ```
