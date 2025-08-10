@@ -2,18 +2,18 @@ Welcome to my fork.  I've been maintaining and adding upgrades to this project.
 
 ### **Installation**
 
-## **Install Node.js**
+# **Install Node.js**
 
 Here’s a quick guide for installing Node.js on [Windows](https://github.com/jesmannstl/zap2xml/wiki/Installation#windows), [Linux, Raspberry Pi](https://github.com/jesmannstl/zap2xml/wiki/Installation#linux-or-raspberry-pi), and [macOS](https://github.com/jesmannstl/zap2xml/wiki/Installation#macos)
 
-# **Windows**
+## **Windows**
 
 * Go to the official Node.js website: https://nodejs.org/
 * Download the LTS (Recommended) Windows Installer.
 * Run the installer and follow the prompts (accept defaults).
 * [Install zap2xml dependencies and build.](https://github.com/jesmannstl/zap2xml/wiki/Installation#install-zap2xml-dependencies-and-build)
 
-# Linux or Raspberry Pi
+## Linux or Raspberry Pi
 
 * Open Terminal and make sure your packages are up to date
 ```
@@ -25,7 +25,7 @@ sudo apt install nodejs npm
 ```
 * [Install zap2xml dependencies and build.](https://github.com/jesmannstl/zap2xml/wiki/Installation#install-zap2xml-dependencies-and-build)
 
-# macOS
+## macOS
 
 * Open Terminal.
 * Install Homebrew if you don’t have it:
@@ -38,7 +38,7 @@ brew install node
 ```
 * [Install zap2xml dependencies and build.](https://github.com/jesmannstl/zap2xml/wiki/Installation#install-zap2xml-dependencies-and-build)
 
-## **Install zap2xml dependencies and build**
+# **Install zap2xml dependencies and build**
 
 You can either download the Zip file and extract to the folder you wish to use
 Or use `git clone` from Command Prompt to download to a zap2xml folder automatically
