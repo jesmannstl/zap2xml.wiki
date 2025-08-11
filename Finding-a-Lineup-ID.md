@@ -4,7 +4,9 @@
 
 The fastest way if you need a lineup ID is to browse to your desired lineup on https://tvtv.us and copy from the URL after `lu`
 
-For Example if you were looking for Directv New York you'd enter your zip code 10001 select Satellite then Directv New York and the url will be `https://www.tvtv.us/ny/new-york/10001/luUSA-DITV501-X` so after `lu` is your desired Lineup Id `USA-DITV501-X`
+For Example if you were looking for DirecTV New York you'd enter your zip code 10001 select Satellite then Directv New York and the url will be `https://www.tvtv.us/ny/new-york/10001/luUSA-DITV501-X` so after `lu` is your desired Lineup Id `USA-DITV501-X`
+
+For Dish Network or DirecTV lineups you may reference the [guide.](https://github.com/jesmannstl/zap2xml/wiki/US-Dish-Directv-Lineups)
 
 ## Canada
 
