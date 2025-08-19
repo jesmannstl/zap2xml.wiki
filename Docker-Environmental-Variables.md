@@ -13,3 +13,4 @@
 | `OUTPUT_FILE`     | Output file name (default: xmltv.xml)                                                                           | xmltv.xml                        |
 | `APPEND_ASTERISK` | Set `TRUE` to add * to Programs that are New or Live                                                            | FALSE                            |
 | `MEDIA_PORTAL`    | Set `TRUE` to list `<episode-num system="xmltv_ns">` tag before others to display                               |                                  | 
+| `NEXTPVR`         | Set `TRUE` to list `<display name>2 WCBSDT</display name>` tag before others to display                               |                                  | 
