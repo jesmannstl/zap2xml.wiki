@@ -13,4 +13,4 @@
 | `--outputFile`     | Output file name (default: xmltv.xml)                                                                           | xmltv.xml                        |
 | `--appendAsterisk` | Add * after Program name labeled New and/or Live                                                                |                                  |
 | `--mediaportal`    | List `<episode-num system="xmltv_ns">` tag first to display Season/Episode on Media Portal                      |                                  |
-| `--nextpvr`        | List `<display name>2 WCBSDT<display name>` tag first to ease matching for NextPVR                              |                                  |
+| `--nextpvr`        | List `<display name>2 WCBSDT</display name>` tag first to ease matching for NextPVR                             |                                  |
