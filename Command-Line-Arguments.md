@@ -15,4 +15,4 @@
 | `--mediaportal`    | List `<episode-num system="xmltv_ns">` tag first to display Season/Episode on Media Portal                      |                                  |
 | `--nextpvr`        | List `<display name>2 WCBSDT</display name>` tag first to ease matching for NextPVR                             |                                  |
 | `--sortname`       | Sort output alphabetically by CallSign. Default is Channel Number from lineup.                                  |                                  |
-| `--stationid`      | Sort output alphabetically by StationId. Default is Channel Number from lineup.                                 |                                  |
+| `--stationid`      | Sort output by StationId. Default is Channel Number from lineup.                                                |                                  |
