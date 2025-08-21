@@ -12,5 +12,7 @@
 | `SLEEP_TIME`      | Sleep time before next run in seconds (default: 21600, Only used with Docker.)                                  | 21600                            |
 | `OUTPUT_FILE`     | Output file name (default: xmltv.xml)                                                                           | xmltv.xml                        |
 | `APPEND_ASTERISK` | Set `TRUE` to add * to Programs that are New or Live                                                            | FALSE                            |
-| `MEDIA_PORTAL`    | Set `TRUE` to list `<episode-num system="xmltv_ns">` tag before others to display                               |                                  | 
-| `NEXTPVR`         | Set `TRUE` to list `<display name>2 WCBSDT</display name>` tag before others to display                               |                                  | 
+| `MEDIA_PORTAL`    | Set `TRUE` to list `<episode-num system="xmltv_ns">` tag before others to display                               | FALSE                                 | 
+| `NEXTPVR`         | Set `TRUE` to list `<display name>2 WCBSDT</display name>` tag before others to display                         | FALSE                                 | 
+| `SORTNAME`        | Set `TRUE` to sort output alphabetically by CallSign. Default is Channel Number from lineup.                    | FALSE                                 |
+| `STATIONID`       | Set `TRUE` to sort output by StationId. Default is Channel Number from lineup.                                  | FALSE                                 |
