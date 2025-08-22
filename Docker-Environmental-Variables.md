@@ -6,7 +6,7 @@
 | `TIMESPAN`        | Timespan in hours (up to 360 = 15 days, default: 72)                                                            | 72                                |
 | `PREF`            | User Preferences, comma separated list. `m` for showing music, `p` for showing pay-per-view, `h` for showing HD | (empty)                          |
 | `COUNTRY`         | Country code (default: `USA`)                                                                                   | USA                              |
-| `POSTAL_CODE`     | Postal code of where shows are available. Only required for Over the Air as long as COUNTRY and LINEUP_ID valid | -                            |
+| `POSTAL_CODE`     | Postal code of where shows are available. Only required for Over the Air as long as COUNTRY and LINEUP_ID valid. Note for Zip Codes that begin with 0 put them in quotes `"014501"` | -                            |
 | `USER_AGENT`      | Custom user agent string for HTTP requests.                                                                     | Uses random if not specified     |
 | `TZ`              | Timezone                                                                                                        | System default                   |
 | `SLEEP_TIME`      | Sleep time before next run in seconds (default: 21600, Only used with Docker.)                                  | 21600                            |
