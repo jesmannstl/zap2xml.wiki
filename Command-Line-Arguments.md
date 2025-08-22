@@ -7,7 +7,7 @@
 | `--timespan`       | Timespan in hours (up to 360 = 15 days, default: 72)                                                            | 72                               |
 | `--pref`           | User Preferences, comma separated list. `m` for showing music, `p` for showing pay-per-view, `h` for showing HD | (empty)                          |
 | `--country`        | Country code (default: `USA`) see [Allowed Country List](https://github.com/jesmannstl/zap2xml/wiki/Allowed-Country-List) for options                                              | USA                              |
-| `--postalCode`     | Postal code of where shows are available. Only required for OTA as long as `country` and `lineupId` valid       | `-`                            |
+| `--postalCode`     | Postal code of where shows are available. Only required for OTA as long as `country` and `lineupId` valid. Note for Zip Codes that begin with 0 put them in quotes `"014501"` | `-`                            |
 | `--userAgent`      | Custom user agent string for HTTP requests.                                                                     | Uses random if not specified     |
 | `--timezone`       | Timezone                                                                                                        | System default                   |
 | `--outputFile`     | Output file name (default: xmltv.xml)                                                                           | xmltv.xml                        |
