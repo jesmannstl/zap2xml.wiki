@@ -46,8 +46,10 @@ Or use `git clone` from Command Prompt to download to a zap2xml folder automatic
 Open Command Prompt/Terminal
 
 If you are using git clone go to the directory you wish to download to 
-Then `git clone https://github.com/jesmannstl/zap2xml.git`
-
+Then 
+```
+git clone https://github.com/jesmannstl/zap2xml.git
+```
 Now that it's downloaded in Command Prompt/Terminal change to the zap2xml directory and install then build
 ```
 cd /path/to/zap2xml
